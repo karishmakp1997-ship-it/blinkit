@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blinkit-Website</title>
+    <link rel="stylesheet" href="shop.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+
+
+    <style>
+        .payment-option-card {
+            border-radius: 18px;
+            border: 1px solid #e0e0e0;
+            transition: all 0.2s ease-in-out;
+        }
+
+        .payment-option-card:hover {
+            background-color: #e6f8eb;
+            border-color: #11723a;
+        }
+
+        .payment-option-card.cash-option:hover {
+            background-color: #ffe9d6;
+            border-color: #ec8106;
+        }
+    </style>
+
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-custom py-3 shadow-sm"
+        style="border-bottom: 4px solid rgb(227, 224, 224);">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="images/w1.png" alt="Logo" style="height:120px;" class="me-2">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <div class="d-flex flex-column flex-lg-column w-100">
+                    <ul class="navbar-nav mx-auto fs-5 fw-bold mb-2 mb-lg-1 gap-2">
+                        <li class="nav-item">
+                            <a class="nav-link normal-link" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link normal-link " href="shop.html">Shopnow</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link normal-link" href="category.html">Categories</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link normal-link" href="blog.html">Blogs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link normal-link" href="contact.html">Contact us</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="about.html">About us</a>
+                        </li>
+                    </ul>
+
+                    <!-- search bar -->
+                    <div class="d-flex justify-content-center">
+                        <div class="search-wrapper position-relative">
+                            <div class="input-group">
+                                <input type="text" id="productSearch" class="form-control search-input"
+                                    placeholder="Search Products">
+                                <button class="btn search-btn" type="button">
+                                    <i class='bx bxs-search fs-1' style='color:#fdfafa'></i>
+                                </button>
+                            </div>
+                            <div id="suggestionBox" class="list-group d-none"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="d-flex align-items-center gap-3 ms-lg-3 position-relative">
+
+                    <!-- BELL ICON -->
+                    <span class="icon-circle" id="bellBtn" style="cursor:pointer;">
+                        <i class='bx bx-bell fs-3' style='color:#fefbfb'></i>
+                    </span>
+
+                    <!-- NOTIFICATION BOX -->
+                    <div id="bellModal" class="shadow rounded-3 bg-white position-absolute"
+                        style="top:60px; right:120px; width:420px; display:none; z-index:1080;">
+                        <div class="d-flex justify-content-between align-items-center p-3 border-bottom">
+                            <div class="d-flex align-items-center">
+                                <span class="text-success me-2 fs-5">●</span>
+                                <h6 class="mb-0 fw-semibold">Order Delivered</h6>
+                            </div>
+                            <button type="button" id="closeBell" class="btn btn-sm btn-light rounded-circle">×</button>
+                        </div>
+                        <div class="p-3">
+                            <p class="mb-1">Your order has been delivered successfully!</p>
+                            <p class="mb-1">Delivered! Hope you enjoy your purchase.</p>
+                            <p class="mb-0">Order Completed! Thank you for shopping with us.</p>
+                        </div>
+                    </div>
+
+                    <!-- REST OF YOUR ICONS -->
+                    <span class="icon-circle">
+                        <a href="cart.html"><i class='bx bx-cart-alt fs-3' style='color:#fffdfd'></i></a>
+                    </span>
+                    <span class="icon-circle">
+                        <a href="wishlist.html"><i class='bx bx-heart fs-3' style='color:#fffdfd'></i></a>
+                    </span>
+                    <span class="icon-circle">
+                        <a href="call.html"><i class='bx bx-headphone fs-3' style='color:#fdfdfd'></i></a>
+                    </span>
+
+                    <div class="d-flex align-items-center profile-block ms-2">
+                        <img src="images/a1 (38).png" alt="Profile">
+                        <div class="ms-2 d-flex flex-column">
+                            <span class="profile-name">David.R</span>
+                            <span class="profile-mail">David@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+    </nav>
+
+    <script>
+        const bellBtn = document.getElementById('bellBtn');
+        const bellModal = document.getElementById('bellModal');
+        const closeBell = document.getElementById('closeBell');
+
+        bellBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            bellModal.style.display = bellModal.style.display === 'block' ? 'none' : 'block';
+        });
+
+        closeBell.addEventListener('click', () => {
+            bellModal.style.display = 'none';
+        });
+
+        document.addEventListener('click', (e) => {
+            if (!bellModal.contains(e.target) && !bellBtn.contains(e.target)) {
+                bellModal.style.display = 'none';
+            }
+        });
+    </script>
+
+
+
+
+    <div class="container my-5">
+
+        <!-- Title -->
+        <div class="text-center mb-3">
+            <h4 class="fw-semibold">Payment option</h4>
+        </div>
+
+        <!-- Step tabs -->
+        <div class="d-flex justify-content-center mb-4">
+            <div class="card border-0 shadow-sm w-100" style="max-width:600px;">
+                <div class="card-body d-flex justify-content-around text-center small">
+                    <span>Product card</span>
+                    <span>Check out page</span>
+                    <span class="fw-semibold text-success">Payment page</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main payment box -->
+        <div class="card border-0 shadow-sm" style="border-radius:22px;">
+            <div class="card-header text-center border-0 py-2"
+                style="background-color:#27ae60; border-radius:22px 22px 0 0;">
+                <span class="text-white fw-semibold">Choose your Payment &amp; Receive the Product</span>
+            </div>
+
+            <div class="card-body">
+                <div class="row align-items-center">
+                    <!-- Left image -->
+                    <div class="col-md-6 text-center mb-4 mb-md-0">
+                        <img src="images/a1 (41).png" class="img-fluid rounded-3" alt="Delivery illustration">
+                        <p class="mt-2 small text-muted mb-0">One tab to Pay →</p>
+                    </div>
+
+                    <!-- Right payment options -->
+                    <div class="col-md-6">
+                        <!-- Google Pay -->
+                        <div class="payment-option-card d-flex align-items-center p-3 mb-3">
+                            <div class="me-3">
+                                <img src="https://via.placeholder.com/60x40?text=GPay" class="img-fluid rounded"
+                                    alt="Google Pay">
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0">Google pay Payment</p>
+                            </div>
+                        </div>
+
+                        <!-- UPI -->
+                        <div class="payment-option-card d-flex align-items-center p-3 mb-3">
+                            <div class="me-3">
+                                <img src="https://via.placeholder.com/60x40?text=UPI" class="img-fluid rounded"
+                                    alt="UPI">
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0">UPI Payment Gateway</p>
+                            </div>
+                        </div>
+
+                        <!-- Debit -->
+                        <div class="payment-option-card d-flex align-items-center p-3 mb-3">
+                            <div class="me-3">
+                                <img src="https://via.placeholder.com/60x40?text=Card" class="img-fluid rounded"
+                                    alt="Card">
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0">Debit Payment Gateway</p>
+                            </div>
+                        </div>
+
+                        <!-- Cash on delivery -->
+                        <div class="payment-option-card cash-option d-flex align-items-center p-3 mb-4">
+                            <div class="me-3">
+                                <img src="https://via.placeholder.com/60x40?text=COD" class="img-fluid rounded"
+                                    alt="COD">
+                            </div>
+                            <div class="flex-grow-1">
+                                <p class="mb-0">Cash on Delivery ( COD )</p>
+                            </div>
+                        </div>
+
+                        <!-- Confirm button (open modal) -->
+                        <div class="text-center text-md-end">
+                            <button class="btn btn-success px-4 rounded-pill" data-bs-toggle="modal"
+                                data-bs-target="#gpayModal">
+                                Confirm Payment
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="gpayModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content rounded-4">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title fw-semibold">Enter Google Pay Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="gpayForm">
+                        <div class="mb-3">
+                            <label class="form-label small">Name</label>
+                            <input type="text" class="form-control" placeholder="Enter Your Name">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small">Enter Google pay ID</label>
+                            <input type="text" class="form-control" placeholder="@someonebank ID">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small">Amount</label>
+                            <input type="number" class="form-control" placeholder="₹ 0.00">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small">Pay with</label>
+                            <select class="form-select">
+                                <option selected>Google pAY</option>
+                                <option>UPI</option>
+                                <option>Debit Card</option>
+                            </select>
+                        </div>
+                    </form>
+
+                    <!-- success text (initially hidden) -->
+                    <p id="paymentSuccessMsg" class="text-success fw-semibold text-center d-none mb-0">
+                        Payment done successfully
+                    </p>
+                </div>
+                <div class="modal-footer border-0">
+                    <button id="proceedBtn" class="btn btn-success w-100 rounded-pill">
+                        Proceed to Payment
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        const proceedBtn = document.getElementById('proceedBtn');
+        const successMsg = document.getElementById('paymentSuccessMsg');
+
+        proceedBtn.addEventListener('click', function (e) {
+            e.preventDefault(); // stop real submit
+
+            // change button + show success text
+            proceedBtn.classList.remove('btn-success');
+            proceedBtn.classList.add('btn-outline-success');
+            proceedBtn.textContent = 'Payment done successfully';
+            successMsg.classList.remove('d-none');
+
+            // after 2 seconds go to invoice / download page
+            setTimeout(function () {
+                window.location.href = 'invoice.html';
+            }, 2000);
+        });
+    </script>
+
+
+    <footer class="bg-black text-white pt-5 pb-4">
+        <div class="container">
+            <div class="row align-items-start">
+                <div class="col-md-2 mb-4 mb-md-0">
+                    <div class="bg-success d-flex align-items-center justify-content-center rounded-3"
+                        style="width:80px;height:80px;">
+                        <img src="images/j1.png" class="mt-5" alt="">
+                    </div>
+                </div>
+
+                <div class="col-md-2 mx-5 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">Home</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Shopnow</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Categories</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Contact</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">About us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Services -->
+                <div class="col-md-2 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">Services</h5>
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Customer service</a>
+                        </li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">My account</a></li>
+                        <li class="mb-2"><a href="#" class="text-white text-decoration-none">Return</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">FAQ</a></li>
+                    </ul>
+                </div>
+
+                <!-- Customer Support -->
+                <div class="col-md-2 mb-4 mb-md-0">
+                    <h5 class="fw-bold mb-3">Customer Support :</h5>
+                    <p class="mb-2">support@Deliverypartner.in</p>
+                    <p class="mb-2">+91 1800-202-2020</p>
+                    <p class="mb-2">Ecom delivery Technologies Pvt. Ltd.</p>
+                    <p class="mb-0">#45, Tech Park, Bengaluru, India <span class="text-danger">📍</span></p>
+                </div>
+
+                <!-- Follow Us -->
+                <div class="col-md-3 text-md-end">
+                    <h5 class="fw-bold me-5 mb-3">Follow Us</h5>
+                    <div class="d-flex d-md-inline-flex gap-3">
+                        <a href="#" class="d-inline-flex align-items-center justify-content-center bg-white rounded-3"
+                            style="width:48px;height:48px;">
+                            <i class='bx bxl-facebook-square  fs-2'></i> </a>
+                        <a href="#" class="d-inline-flex align-items-center justify-content-center bg-white rounded-3"
+                            style="width:48px;height:48px;">
+                            <i class='bx bxl-instagram-alt text-danger fs-3'></i> </a>
+                        <a href="#" class="d-inline-flex align-items-center justify-content-center bg-white rounded-3"
+                            style="width:48px;height:48px;">
+                            <i class='bx bxl-whatsapp-square fs-3' style='color:#29b813'></i> </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- dotted line -->
+            <hr class=" border-2 border-light" style="border-style:dotted; opacity:0.7;">
+
+            <!-- bottom text -->
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="mb-0 fs-5">
+                        © 2025 ECOM DELIVERY PARTNER. All rights reserved.
+                    </p>
+                </div>
+            </div>
+            </hr>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

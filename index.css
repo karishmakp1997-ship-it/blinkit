@@ -1,0 +1,171 @@
+body {
+    height: 100%;
+    background-color: #f8fbfd !important;
+}
+
+.navbar-custom {
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.nav-link,
+.navbar-brand {
+    font-weight: 600;
+    font-size: 1.05rem;
+}
+
+.nav-link.active {
+    background-color: #26de57;
+    color: #fff !important;
+    border-radius: 0 15px 0 0;
+    padding-inline: 0.5rem !important;
+    font-size: 18px!important;
+}
+
+.nav-link.normal-link {
+    color: #090909 !important;
+    border-radius: 999px;
+    padding-inline: 1.5rem !important;
+    
+}
+
+.icon-circle {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #23b34a;
+    color: #ffffff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+}
+
+.profile-block img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.profile-mail {
+    font-size: 0.8rem;
+    color: #666666;
+}
+
+.search-wrapper {
+    width: 320px!important;
+}
+
+.search-input {
+    border-right: 0 !important;
+    background-color: #28ce55 !important;
+    color: #ffffff !important;
+}
+
+.search-input::placeholder {
+    color: #e8ffe8 !important;
+    font-weight: bold;
+
+}
+
+.search-btn {
+    background-color: #2dd259 !important;
+    color: #ffffff;
+}
+
+#suggestionBox {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 20;
+    background: #ffffff;
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+#suggestionBox .list-group-item {
+    cursor: pointer;
+}
+
+#suggestionBox .list-group-item:hover {
+    background-color: #f2fff5;
+}
+
+/* hero section */
+.hero-section {
+    display: flex;
+    align-items: stretch;
+}
+
+.hero-left {
+    background-color: #23b34a;
+    color: #ffffff;
+}
+
+.hero-title-main {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.hero-title-sub {
+    font-size: 2.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.faq-wrapper {
+    max-width: 1200px;
+    margin: 60px auto;
+}
+
+.accordion-item {
+    border: none;
+    margin-bottom: 18px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+    background: #ffffff;
+
+}
+
+.accordion-button {
+    padding: 22px 26px;
+    font-size: 1.2rem!important;
+    font-weight: 600;
+    background: #ffffff !important;
+    color: #000000;
+        line-height: 2;
+
+}
+
+.accordion-button:not(.collapsed) {
+    background: #27ae3b;
+    color: #000000;
+    box-shadow: none;
+}
+
+.accordion-button:not(.collapsed)::after {
+    transform: rotate(-180deg);
+    filter: invert(1);
+}
+
+.accordion-body {
+    background: #27ae3b;
+    color: #ffffff;
+    padding: 18px 26px 22px;
+    font-size: 1.2rem;
+    line-height: 2;
+}
+
+
+
+/* shop css */

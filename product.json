@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "title": "INK BLUE PEN",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Stationery & Office",
+    "price": 29,
+    "category": "Stationery & Office",
+    "img": "images/a1 (10).png"
+  },
+  {
+    "id": 2,
+    "title": "Fruits and Vegetables",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fruits & Vegetables",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/a1 (19).png"
+  },
+  {
+    "id": 3,
+    "title": "Vegetable carrot 1kg",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fruits & Vegetables",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/a1 (8).png"
+  },
+  {
+    "id": 4,
+    "title": "Fortune oil 250g",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Home & Cleaning",
+    "price": 29,
+    "category": "Home & Cleaning",
+    "img": "images/a1 (48).png"
+  },
+  {
+    "id": 5,
+    "title": "Green Grapes 1KG",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fresh Fruits",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/a1 (1).png"
+  },
+  {
+    "id": 6,
+    "title": "Dairy and Breakfast",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Dairy & Breakfast",
+    "price": 29,
+    "category": "Dairy & Breakfast",
+    "img": "images/a1 (13).png"
+  },
+  {
+    "id": 7,
+    "title": "Lyson Sanitizer 1Ltr",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Home & Cleaning",
+    "price": 29,
+    "category": "Home & Cleaning",
+    "img": "images/a1 (46).png"
+  },
+  {
+    "id": 8,
+    "title": "The Johnsnow wallpaper",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Special offer",
+    "price": 29,
+    "category": "Wallpapers",
+    "img": "images/a1 (33).png"
+  },
+  {
+    "id": 9,
+    "title": "Airpad Band",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Electronics",
+    "price": 29,
+    "category": "Electronics",
+    "img": "images/a1 (8).png"
+  },
+  {
+    "id": 10,
+    "title": "INK BLUE PEN",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Stationery & Office",
+    "price": 29,
+    "category": "Stationery & Office",
+    "img": "images/a1 (10).png"
+  },
+  {
+    "id": 11,
+    "title": "Fruits and Vegetables",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fruits & Vegetables",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/a1 (34).png"
+  },
+  {
+    "id": 12,
+    "title": "Vegetable carrot 1kg",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fruits & Vegetables",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/a1 (5).png"
+  },
+  {
+    "id": 13,
+    "title": "Fortune oil 250g",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Home & Cleaning",
+    "price": 29,
+    "category": "Home & Cleaning",
+    "img": "images/ss1 (3).png"
+  },
+  {
+    "id": 14,
+    "title": "Green Grapes 1KG",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Fresh Fruits",
+    "price": 29,
+    "category": "Fruits & Vegetables",
+    "img": "images/ss1 (1).png"
+  },
+  {
+    "id": 15,
+    "title": "Dairy and Breakfast",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Dairy & Breakfast",
+    "price": 29,
+    "category": "Dairy & Breakfast",
+    "img": "images/ss1 (2).png"
+  },
+  {
+    "id": 16,
+    "title": "Lyson Sanitizer 1Ltr",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Home & Cleaning",
+    "price": 29,
+    "category": "Home & Cleaning",
+    "img": "images/a1 (21).png"
+  },
+  {
+    "id": 17,
+    "title": "The Johnsnow wallpaper",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Special offer",
+    "price": 29,
+    "category": "Wallpapers",
+    "img": "images/a1 (20).png"
+  },
+  {
+    "id": 18,
+    "title": "Airpad Band",
+    "tag": "25% Big Offer Coming Soon",
+    "badge": "Electronics",
+    "price": 29,
+    "category": "Electronics",
+    "img": "images/a1 (24).png"
+  }
+]
